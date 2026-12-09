@@ -51,7 +51,7 @@ export default function Academic() {
     // </main>
     <main className="overflow-hidden bg-white text-[#41464c]">
       {/* Hero Content */}
-      <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-9 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:py-22 px-2 py-20">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-4xl text-center">
             {/* <span className="inline-flex items-center rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm">
@@ -65,7 +65,7 @@ export default function Academic() {
               {data.hero.title}
             </h1>
 
-            <p className="mx-auto mt-3 max-w-2xl text-base leading-4 text-gray-600 sm:text-lg lg:leading-6">
+            <p className="mx-auto mt-3 max-w-2xl text-base sm:leading-7 text-gray-600 sm:text-lg leading-6">
               {data.hero.description}
             </p>
 
@@ -81,14 +81,14 @@ export default function Academic() {
       {/* Who We Support */}
       <section className="sm:px-6 sm:py-10 lg:px-8 lg:py-8">
         <div className="mx-auto max-w-7xl">
-          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16 p-[1rem] p-0">
             {/* Heading and Description */}
             <div>
               <span className="text-sm font-bold uppercase tracking-[0.2em] text-primary">
                 Who We Work With
               </span>
 
-              <h2 className="font-bold leading-tight sm:text-lg lg:text-3xl">
+              <h2 className="font-bold leading-tight text-lg sm:text-3xl mt-4 mb-2">
                 {data.whoWeSupport.heading}
               </h2>
 
@@ -358,10 +358,10 @@ export default function Academic() {
             <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full border-[30px] border-white/5" />
             <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-primary/10 blur-3xl" />
 
-            <div className="relative grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-14">
+            <div className="relative grid gap-10 lg:grid-cols-[1.1fr_1.1fr] lg:items-center lg:gap-14">
               {/* Budget Content */}
               <div>
-                <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-black">
+                <span className="inline-flex rounded-full border border-white/20 bg-white/10 text-sm font-semibold text-black">
                   Flexible Research Solutions
                 </span>
 
@@ -369,7 +369,7 @@ export default function Academic() {
                   {data.budget.heading}
                 </h3>
 
-                <div className="mt-5 h-1 w-16 rounded-full bg-primary" />
+                <div className="mt-2 h-1 w-[7rem] rounded-full bg-primary" />
 
                 <p className="mt-6 text-sm leading-7 text-black sm:text-base">
                   {data.budget.description}
@@ -386,9 +386,9 @@ export default function Academic() {
                   {data.budget.options.map((option, index) => (
                     <li
                       key={index}
-                      className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 p-4 transition duration-300 hover:bg-white/10"
+                      className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 transition duration-300 hover:bg-white/10"
                     >
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-black">
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
                         ✓
                       </span>
 
@@ -402,7 +402,7 @@ export default function Academic() {
             </div>
 
             {/* Budget Bottom Text */}
-            <div className="relative mt-8 rounded-xl bg-blue-50/70 p-5 sm:p-6">
+            <div className="relative mt-8 rounded-xl p-5 sm:p-6 bg-[#3080ff14] backdrop-blur-[72rem]">
               <p className="text-sm leading-7 text-black sm:text-base">
                 {data.budget.bottomText}
               </p>
