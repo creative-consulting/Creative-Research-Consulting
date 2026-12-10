@@ -5,50 +5,6 @@ const data: AcademicResearchPageData = academicData;
 
 export default function Academic() {
   return (
-    // <main className="container px-4 sm:px-6 lg:px-8 mx-auto">
-    //   <section className="mt-7">
-    //     <h1>{data.hero.title}</h1>
-    //     <p>{data.hero.subtitle}</p>
-    //     <p>{data.hero.description}</p>
-    //   </section>
-
-    //   <section>
-    //     <h2>{data.whoWeSupport.heading}</h2>
-    //     <p>{data.whoWeSupport.description}</p>
-
-    //     <ul>
-    //       {data.whoWeSupport.items.map((item, index) => (
-    //         <li key={index}>{item}</li>
-    //       ))}
-    //     </ul>
-    //   </section>
-
-    //   <section>
-    //     <h2>{data.services.heading}</h2>
-
-    //     {data.services.items.map((service, index) => (
-    //       <div key={index}>
-    //         <h3>{service.title}</h3>
-
-    //         {service.paragraphs.map((paragraph, paragraphIndex) => (
-    //           <p key={paragraphIndex}>{paragraph}</p>
-    //         ))}
-
-    //         {service.subHeading && <h4>{service.subHeading}</h4>}
-
-    //         {service.features && (
-    //           <ul>
-    //             {service.features.map((feature, featureIndex) => (
-    //               <li key={featureIndex}>{feature}</li>
-    //             ))}
-    //           </ul>
-    //         )}
-
-    //         {service.bottomText && <p>{service.bottomText}</p>}
-    //       </div>
-    //     ))}
-    //   </section>
-    // </main>
     <main className="overflow-hidden bg-white text-[#41464c]">
       {/* Hero Content */}
       <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:py-22 px-2 py-20">
@@ -151,8 +107,6 @@ export default function Academic() {
             <h2 className="mt-5 text-xl font-bold leading-tight sm:text-4xl lg:text-2xl">
               {data.services.heading}
             </h2>
-
-            <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-primary" />
           </div>
 
           {/* Service Cards */}
@@ -238,8 +192,6 @@ export default function Academic() {
             <h2 className="mt-5 text-2xl font-bold leading-tight text-[#41464c] sm:text-3xl lg:text-4xl">
               Supporting Research with Quality, Ethics and Transparency
             </h2>
-
-            <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-primary" />
           </div>
 
           {/* Quality Control */}
@@ -406,6 +358,257 @@ export default function Academic() {
               <p className="text-sm leading-7 text-black sm:text-base">
                 {data.budget.bottomText}
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How We Work - Process Section */}
+      <section
+        id="research-process"
+        className="relative overflow-hidden bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+      >
+        <div className="mx-auto max-w-7xl">
+          {/* Section Header */}
+          <div className="mx-auto mb-14 max-w-3xl text-center sm:mb-16">
+            <span className="inline-flex rounded-full border border-primary/10 bg-blue-50 px-4 py-2 text-sm font-semibold text-primary">
+              Our Working Process
+            </span>
+
+            <h2 className="mt-5 text-2xl font-bold leading-tight text-[#41464c] sm:text-3xl lg:text-4xl">
+              {data.process.heading}
+            </h2>
+            <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">
+              A clear and structured approach to managing your academic research
+              fieldwork from planning to final delivery.
+            </p>
+          </div>
+
+          {/* Process Steps */}
+          <div className="relative">
+            {/* Desktop Timeline Line */}
+            <div className="absolute left-[10%] right-[10%] top-8 hidden h-0.5 bg-gradient-to-r from-primary/20 via-primary to-primary/20 lg:block" />
+
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-5">
+              {data.process.steps.map((step, index) => (
+                <article
+                  key={index}
+                  className="group relative flex gap-5 rounded-2xl border border-gray-100 bg-gray-50 p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-lg sm:p-6 lg:flex-col lg:items-center lg:border-transparent lg:bg-white lg:p-4 lg:text-center lg:shadow-none lg:hover:border-gray-100 lg:hover:shadow-lg"
+                >
+                  {/* Step Number */}
+                  <div className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border-4 border-white bg-primary text-xl font-extrabold text-white shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rounded-full">
+                    {String(index + 1).padStart(2, "0")}
+                  </div>
+
+                  {/* Step Content */}
+                  <div className="flex-1 lg:mt-5">
+                    <span className="text-xs font-bold uppercase tracking-widest text-primary">
+                      Step {index + 1}
+                    </span>
+
+                    <h3 className="mt-2 text-base font-bold leading-snug text-[#41464c] transition-colors group-hover:text-primary sm:text-lg">
+                      {step.title}
+                    </h3>
+
+                    <p className="mt-3 text-sm leading-7 text-gray-600">
+                      {step.description}
+                    </p>
+                  </div>
+
+                  {/* Mobile Connector */}
+                  {index !== data.process.steps.length - 1 && (
+                    <div className="absolute -bottom-8 left-[2.95rem] h-8 w-0.5 bg-primary/30 lg:hidden" />
+                  )}
+                </article>
+              ))}
+            </div>
+          </div>
+
+          {/* Bottom Note */}
+          <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-primary/10 bg-blue-50/70 p-5 text-center sm:mt-16 sm:p-7">
+            <p className="text-sm leading-7 text-gray-700 sm:text-base">
+              From the initial research brief to final deliverables, we keep the
+              process structured, transparent and aligned with your agreed
+              research requirements.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section
+        id="faq"
+        className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+      >
+        <div className="mx-auto max-w-5xl">
+          {/* Section Header */}
+          <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-14">
+            <span className="inline-flex rounded-full border border-primary/10 bg-blue-50 px-4 py-2 text-sm font-semibold text-primary">
+              Got Questions?
+            </span>
+
+            <h2 className="mt-5 text-2xl font-bold leading-tight text-[#41464c] sm:text-3xl lg:text-4xl">
+              {data.faq.heading}
+            </h2>
+
+            <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">
+              Find answers to common questions about our academic research
+              support services.
+            </p>
+          </div>
+
+          {/* FAQ Accordion */}
+          <div className="space-y-4">
+            {data.faq.items.map((item, index) => (
+              <details
+                key={index}
+                className="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-all duration-300 open:border-primary/30 open:shadow-md"
+              >
+                {/* Question */}
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 sm:p-6 [&::-webkit-details-marker]:hidden">
+                  <div className="flex items-start gap-4">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-sm font-bold text-primary transition-colors group-open:bg-primary group-open:text-white">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h3 className="pt-1 text-sm font-semibold leading-6 text-[#41464c] transition-colors group-hover:text-primary sm:text-base lg:text-lg">
+                      {item.question}
+                    </h3>
+                  </div>
+
+                  {/* Plus / Minus Icon */}
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gray-100 text-xl font-medium text-primary transition-all duration-300 group-open:rotate-180 group-open:bg-primary group-open:text-white">
+                    <span className="group-open:hidden">+</span>
+                    <span className="hidden group-open:inline">−</span>
+                  </span>
+                </summary>
+
+                {/* Answer */}
+                <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 group-open:grid-rows-[1fr]">
+                  <div className="overflow-hidden">
+                    <div className="border-t border-gray-100 px-5 pb-5 pt-4 sm:px-6 sm:pb-6 sm:pl-[4.5rem]">
+                      <p className="text-sm leading-7 text-gray-600 sm:text-base">
+                        {item.answer}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            ))}
+          </div>
+
+          {/* Bottom Text */}
+          <div className="mt-10 text-center">
+            <p className="text-sm text-gray-600 sm:text-base">
+              Still have questions about your research project?
+            </p>
+
+            <a
+              href="/contact"
+              className="mt-3 inline-flex items-center gap-2 font-semibold text-primary transition-colors hover:text-[#41464c]"
+            >
+              Contact Our Team
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      {/* Academic Research CTA Section */}
+      <section
+        id="academic-cta"
+        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+      >
+        <div className="mx-auto max-w-7xl">
+          <div className="relative overflow-hidden rounded-3xl bg-[#41464c] px-6 py-10 shadow-xl sm:px-10 sm:py-14 lg:px-14 lg:py-16">
+            {/* Decorative Shapes */}
+            <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border-[35px] border-white/5" />
+            <div className="pointer-events-none absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
+
+            <div className="relative grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-14">
+              {/* CTA Heading */}
+              <div>
+                <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-white">
+                  Start Your Research Journey
+                </span>
+
+                <h2 className="mt-6 text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">
+                  {data.cta.heading}
+                </h2>
+
+                <div className="mt-6 h-1 w-20 rounded-full bg-primary" />
+
+                <p className="mt-6 text-base leading-8 text-gray-300 sm:text-lg">
+                  {data.cta.description}
+                </p>
+
+                {/* CTA Button */}
+                <a
+                  href={data.cta.buttonLink}
+                  className="mt-8 inline-flex items-center justify-center gap-3 rounded-xl bg-primary px-6 py-4 text-sm font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-primary hover:shadow-xl sm:px-8 sm:text-base"
+                >
+                  {data.cta.buttonText}
+                  <span aria-hidden="true" className="text-lg">
+                    →
+                  </span>
+                </a>
+
+                {/* Email */}
+                <div className="mt-8 border-t border-white/15 pt-6">
+                  <p className="text-sm font-medium text-gray-400">
+                    Have a research enquiry?
+                  </p>
+
+                  <a
+                    href={`mailto:${data.cta.email}`}
+                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-primary sm:text-base"
+                  >
+                    <span aria-hidden="true">✉</span>
+                    {data.cta.email}
+                  </a>
+                </div>
+              </div>
+
+              {/* Required Information Card */}
+              <div className="rounded-2xl border border-white/10 bg-white p-6 shadow-lg sm:p-8 lg:p-9">
+                <div className="mb-6">
+                  <span className="text-sm font-bold uppercase tracking-wider text-primary">
+                    Before You Contact Us
+                  </span>
+
+                  <h3 className="mt-2 text-xl font-bold text-[#41464c] sm:text-2xl">
+                    Information to Include
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-7 text-gray-500">
+                    For an accurate quotation, please include:
+                  </p>
+                </div>
+
+                <ul className="grid gap-3 sm:grid-cols-2">
+                  {data.cta.requiredInformation.map((item, index) => (
+                    <li
+                      key={index}
+                      className="flex items-start gap-3 rounded-xl border border-gray-100 bg-gray-50 p-3 transition-all duration-300 hover:border-primary/30 hover:bg-blue-50/50"
+                    >
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">
+                        ✓
+                      </span>
+
+                      <span className="text-sm leading-6 text-gray-700">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                {/* Bottom Note */}
+                <div className="mt-6 rounded-xl bg-blue-50 p-4">
+                  <p className="text-sm leading-6 text-gray-600">
+                    Providing these details will help our team better understand
+                    your research requirements and prepare a suitable quotation.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
