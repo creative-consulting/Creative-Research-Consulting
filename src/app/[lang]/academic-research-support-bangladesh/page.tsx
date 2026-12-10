@@ -393,10 +393,10 @@ export default function Academic() {
               {data.process.steps.map((step, index) => (
                 <article
                   key={index}
-                  className="group relative flex gap-5 rounded-2xl sm:border border-0 bg-gray-50 p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 border-primary/30 hover:bg-white hover:shadow-lg sm:p-6 sm:flex-col sm:items-center sm:border-transparent sm:bg-white sm:p-4 lg:text-center sm:hover:border-gray-100 sm:hover:border-primary/30 sm:bg-gray-50 hover:border-primary/30 sm:hover:shadow-lg"
+                  className="group relative flex gap-5 rounded-2xl sm:border border-0 bg-gray-50 p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 border-primary/30 hover:bg-white hover:shadow-lg sm:p-3 sm:flex-col sm:items-center sm:border-transparent sm:bg-white sm:p-4 lg:text-center sm:hover:border-gray-100 sm:hover:border-primary/30 sm:bg-gray-50 hover:border-primary/30 sm:hover:shadow-lg"
                 >
                   {/* Step Number */}
-                  <div className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border-4 border-white bg-primary text-xl font-extrabold text-white shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rounded-full">
+                  <div className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center sm:rounded-full rounded-2xl border-4 border-white bg-primary text-xl font-extrabold text-white shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rounded-full">
                     {String(index + 1).padStart(2, "0")}
                     {/* <span className="text-xs font-bold uppercase tracking-widest text-primary">
                       Step {index + 1}
@@ -404,7 +404,7 @@ export default function Academic() {
                   </div>
 
                   {/* Step Content */}
-                  <div className="flex-1 lg:mt-5">
+                  <div className="flex-1">
                     {/* <span className="text-xs font-bold uppercase tracking-widest text-primary">
                       Step {index + 1}
                     </span> */}
