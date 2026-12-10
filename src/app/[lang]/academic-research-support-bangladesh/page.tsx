@@ -366,19 +366,19 @@ export default function Academic() {
       {/* How We Work - Process Section */}
       <section
         id="research-process"
-        className="relative overflow-hidden bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        className="relative overflow-hidden bg-white px-0 py-8 sm:px-8 sm:py-24"
       >
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
-          <div className="mx-auto mb-14 text-center sm:mb-16">
+          <div className="mx-auto mb-3 text-center sm:mb-16">
             <span className="inline-flex rounded-full border border-primary/10 bg-blue-50 px-4 py-2 text-sm font-semibold text-primary">
               Our Working Process
             </span>
 
-            <h2 className="mt-5 text-2xl font-bold leading-tight text-[#41464c] sm:text-3xl lg:text-4xl">
+            <h2 className="mt-5 text-xl font-bold leading-tight text-[#41464c] sm:text-4xl">
               {data.process.heading}
             </h2>
-            <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">
+            <p className="sm:mt-5 mt-2 text-sm sm:leading-7 leading-5 text-gray-600 sm:text-base">
               A clear and structured approach to managing your academic research
               fieldwork from planning to final delivery.
             </p>
@@ -393,18 +393,21 @@ export default function Academic() {
               {data.process.steps.map((step, index) => (
                 <article
                   key={index}
-                  className="group relative flex gap-5 rounded-2xl border border-gray-100 bg-gray-50 p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 hover:bg-white hover:shadow-lg sm:p-6 lg:flex-col lg:items-center lg:border-transparent lg:bg-white lg:p-4 lg:text-center lg:shadow-none lg:hover:border-gray-100 lg:hover:shadow-lg"
+                  className="group relative flex gap-5 rounded-2xl sm:border border-0 bg-gray-50 p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 border-primary/30 hover:bg-white hover:shadow-lg sm:p-6 sm:flex-col sm:items-center sm:border-transparent sm:bg-white sm:p-4 lg:text-center sm:hover:border-gray-100 sm:hover:border-primary/30 sm:bg-gray-50 hover:border-primary/30 sm:hover:shadow-lg"
                 >
                   {/* Step Number */}
                   <div className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border-4 border-white bg-primary text-xl font-extrabold text-white shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rounded-full">
                     {String(index + 1).padStart(2, "0")}
+                    {/* <span className="text-xs font-bold uppercase tracking-widest text-primary">
+                      Step {index + 1}
+                    </span> */}
                   </div>
 
                   {/* Step Content */}
                   <div className="flex-1 lg:mt-5">
-                    <span className="text-xs font-bold uppercase tracking-widest text-primary">
+                    {/* <span className="text-xs font-bold uppercase tracking-widest text-primary">
                       Step {index + 1}
-                    </span>
+                    </span> */}
 
                     <h3 className="mt-2 text-base font-bold leading-snug text-[#41464c] transition-colors group-hover:text-primary sm:text-lg">
                       {step.title}
@@ -436,22 +439,19 @@ export default function Academic() {
       </section>
 
       {/* FAQ Section */}
-      <section
-        id="faq"
-        className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
-      >
+      <section id="faq" className="bg-white px-4 py-7 sm:px-8 sm:py-24">
         <div className="mx-auto max-w-5xl">
           {/* Section Header */}
-          <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-14">
+          <div className="mx-auto sm:mb-12 mb-5 max-w-3xl text-center sm:mb-14">
             <span className="inline-flex rounded-full border border-primary/10 bg-blue-50 px-4 py-2 text-sm font-semibold text-primary">
               Got Questions?
             </span>
 
-            <h2 className="mt-5 text-2xl font-bold leading-tight text-[#41464c] sm:text-3xl lg:text-4xl">
+            <h2 className="sm:mt-5 mt-2 text-2xl font-bold leading-tight text-[#41464c] sm:text-3xl lg:text-4xl">
               {data.faq.heading}
             </h2>
 
-            <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">
+            <p className="sm:mt-5 mt-2 text-sm sm:leading-7 leading-5 text-gray-600 sm:text-base">
               Find answers to common questions about our academic research
               support services.
             </p>
@@ -498,7 +498,7 @@ export default function Academic() {
           </div>
 
           {/* Bottom Text */}
-          <div className="mt-10 text-center">
+          <div className="sm:mt-10 mt-3 text-center">
             <p className="text-sm text-gray-600 sm:text-base">
               Still have questions about your research project?
             </p>
@@ -516,10 +516,10 @@ export default function Academic() {
       {/* Academic Research CTA Section */}
       <section
         id="academic-cta"
-        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-7 sm:px-6 sm:py-20"
       >
-        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
-          <div className="relative overflow-hidden rounded-3xl bg-[#41464c] px-6 py-10 shadow-xl sm:px-10 sm:py-14 lg:px-14 lg:py-16">
+        <div className="container px-0 sm:px-4 mx-auto">
+          <div className="relative overflow-hidden rounded-3xl bg-[#41464c] px-4 py-5 shadow-xl sm:px-10 sm:py-14">
             {/* Decorative Shapes */}
             <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border-[35px] border-white/5" />
             <div className="pointer-events-none absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
@@ -531,20 +531,20 @@ export default function Academic() {
                   Start Your Research Journey
                 </span>
 
-                <h2 className="mt-6 text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">
+                <h2 className="sm:mt-6 mt-3  font-extrabold leading-tight text-white text-xl sm:text-5xl">
                   {data.cta.heading}
                 </h2>
 
-                <div className="mt-6 h-1 w-20 rounded-full bg-primary" />
+                <div className="sm:mt-6 mt:2 h-1 sm:w-20 w-26 rounded-full bg-primary" />
 
-                <p className="mt-6 text-base leading-8 text-gray-300 sm:text-lg">
+                <p className="mt-6 text-base sm:leading-8 leading-6 text-gray-300 sm:text-lg">
                   {data.cta.description}
                 </p>
 
                 {/* CTA Button */}
                 <a
                   href={data.cta.buttonLink}
-                  className="mt-8 inline-flex items-center justify-center gap-3 rounded-xl bg-primary px-6 py-4 text-sm font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-primary hover:shadow-xl sm:px-8 sm:text-base"
+                  className="mt-8 inline-flex items-center justify-center gap-3 rounded-xl bg-primary sm:px-6 px-3 sm:py-4 py-2.5 text-sm font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-primary hover:shadow-xl sm:px-8 sm:text-base"
                 >
                   {data.cta.buttonText}
                   <span aria-hidden="true" className="text-lg">
@@ -569,7 +569,7 @@ export default function Academic() {
               </div>
 
               {/* Required Information Card */}
-              <div className="rounded-2xl border border-white/10 bg-white p-6 shadow-lg sm:p-8 lg:p-9">
+              <div className="rounded-2xl border border-white/10 bg-white shadow-lg sm:p-9 py-4 px-[0.8rem]">
                 <div className="mb-6">
                   <span className="text-sm font-bold uppercase tracking-wider text-primary">
                     Before You Contact Us
