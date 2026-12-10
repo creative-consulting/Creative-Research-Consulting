@@ -8,7 +8,7 @@ export default function Academic() {
     <main className="overflow-hidden bg-white text-[#41464c]">
       {/* Hero Content */}
       <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:py-22 px-2 py-20">
-        <div className="mx-auto max-w-7xl">
+        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           <div className="mx-auto max-w-4xl text-center">
             {/* <span className="inline-flex items-center rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm">
               Academic Research Support
@@ -36,7 +36,7 @@ export default function Academic() {
 
       {/* Who We Support */}
       <section className="sm:px-6 sm:py-10 lg:px-8 lg:py-8">
-        <div className="mx-auto max-w-7xl">
+        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16 p-[1rem] p-0">
             {/* Heading and Description */}
             <div>
@@ -97,7 +97,7 @@ export default function Academic() {
         id="services"
         className="bg-gray-50 px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
       >
-        <div className="mx-auto max-w-7xl">
+        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
           <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
             <span className="inline-flex rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary">
@@ -182,7 +182,7 @@ export default function Academic() {
         id="research-standards"
         className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
       >
-        <div className="mx-auto max-w-7xl">
+        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
           <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-16">
             <span className="inline-flex rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm">
@@ -368,9 +368,9 @@ export default function Academic() {
         id="research-process"
         className="relative overflow-hidden bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
       >
-        <div className="mx-auto max-w-7xl">
+        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
-          <div className="mx-auto mb-14 max-w-3xl text-center sm:mb-16">
+          <div className="mx-auto mb-14 text-center sm:mb-16">
             <span className="inline-flex rounded-full border border-primary/10 bg-blue-50 px-4 py-2 text-sm font-semibold text-primary">
               Our Working Process
             </span>
@@ -518,7 +518,7 @@ export default function Academic() {
         id="academic-cta"
         className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
       >
-        <div className="mx-auto max-w-7xl">
+        <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           <div className="relative overflow-hidden rounded-3xl bg-[#41464c] px-6 py-10 shadow-xl sm:px-10 sm:py-14 lg:px-14 lg:py-16">
             {/* Decorative Shapes */}
             <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border-[35px] border-white/5" />
