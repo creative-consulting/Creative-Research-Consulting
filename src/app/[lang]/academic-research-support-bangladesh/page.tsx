@@ -7,7 +7,7 @@ export default function Academic() {
   return (
     <main className="overflow-hidden bg-white text-[#41464c]">
       {/* Hero Content */}
-      <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:py-22 px-2 py-20">
+      <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:py-22 sm:pt-0 sm:pb-0 px-2 py-0 pt-23 pb-15">
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           <div className="mx-auto max-w-4xl text-center">
             {/* <span className="inline-flex items-center rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm">
@@ -35,9 +35,9 @@ export default function Academic() {
       </section>
 
       {/* Who We Support */}
-      <section className="sm:px-6 sm:py-10 lg:px-8 lg:py-8">
+      <section className="sm:px-6 sm:py-10 px-0 py-7">
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
-          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16 p-[1rem] p-0">
+          <div className="grid items-center sm:gap-10 gap-3 lg:grid-cols-2 lg:gap-16 sm:p-[1rem] p-0">
             {/* Heading and Description */}
             <div>
               <span className="text-sm font-bold uppercase tracking-[0.2em] text-primary">
@@ -53,18 +53,18 @@ export default function Academic() {
               <p className="mt-6 text-base leading-8 text-gray-600 sm:text-lg">
                 {data.whoWeSupport.subHeading}
               </p>
-              <p className="mt-6 text-base leading-8 text-gray-600 sm:text-lg">
+              <p className="sm:mt-6 mt-2 text-base leading-8 text-gray-600 sm:text-lg">
                 {data.whoWeSupport.description}
               </p>
               {data.whoWeSupport.bottomText && (
-                <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">
+                <p className="sm:mt-5 mt-2  text-sm leading-7 text-gray-600 sm:text-base">
                   {data.whoWeSupport.bottomText}
                 </p>
               )}
             </div>
 
             {/* Support Items */}
-            <div className="rounded-2xl border border-gray-100 bg-gray-50 p-5 sm:p-8">
+            <div className="rounded-2xl border border-gray-100 bg-gray-50 p-2 sm:p-8">
               <ul className="space-y-4">
                 {data.whoWeSupport.items.map((item, index) => (
                   <li
@@ -93,18 +93,15 @@ export default function Academic() {
       </section>
 
       {/* Services */}
-      <section
-        id="services"
-        className="bg-gray-50 px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
-      >
+      <section id="services" className="bg-gray-50 px-0 py-8 sm:px-6 sm:py-16">
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
-          <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <div className="mx-auto mb-4 max-w-3xl text-center sm:mb-14">
             <span className="inline-flex rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary">
               Our Expertise
             </span>
 
-            <h2 className="mt-5 text-xl font-bold leading-tight sm:text-4xl lg:text-2xl">
+            <h2 className="sm:mt-5 mt-3 text-xl font-bold leading-tight sm:text-4xl lg:text-2xl">
               {data.services.heading}
             </h2>
           </div>
@@ -180,7 +177,7 @@ export default function Academic() {
       {/* Research Quality, Ethics, Coverage & Budget */}
       <section
         id="research-standards"
-        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-0 py-8 sm:px-6 sm:py-20"
       >
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
@@ -305,31 +302,31 @@ export default function Academic() {
           </div>
 
           {/* Academic Budget */}
-          <div className="relative overflow-hidden border border-gray-100 bg-white p-6 shadow-sm rounded-3xl sm:p-9 lg:p-12">
+          <div className="relative overflow-hidden border border-gray-100 bg-white p-4 shadow-sm rounded-3xl sm:p-9 lg:p-12">
             {/* Decorative Shape */}
             <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full border-[30px] border-white/5" />
             <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-primary/10 blur-3xl" />
 
-            <div className="relative grid gap-10 lg:grid-cols-[1.1fr_1.1fr] lg:items-center lg:gap-14">
+            <div className="relative grid sm:gap-10 gap-2 lg:grid-cols-[1.1fr_1.1fr] lg:items-center lg:gap-14">
               {/* Budget Content */}
               <div>
                 <span className="inline-flex rounded-full border border-white/20 bg-white/10 text-sm font-semibold text-black">
                   Flexible Research Solutions
                 </span>
 
-                <h3 className="mt-5 text-2xl font-bold leading-tight text-black sm:text-3xl lg:text-4xl">
+                <h3 className="mt-5 text-xl font-bold leading-tight text-black sm:text-3xl">
                   {data.budget.heading}
                 </h3>
 
                 <div className="mt-2 h-1 w-[7rem] rounded-full bg-primary" />
 
-                <p className="mt-6 text-sm leading-7 text-black sm:text-base">
+                <p className="sm:mt-6 mt-4 text-sm leading-7 text-black sm:text-base">
                   {data.budget.description}
                 </p>
               </div>
 
               {/* Budget Options */}
-              <div className="rounded-2xl border border-white/10 bg-white/10 p-5 backdrop-blur-sm sm:p-7">
+              <div className="rounded-2xl border border-white/10 bg-white/10 pt-0 backdrop-blur-sm sm:pt-7">
                 <h4 className="mb-5 text-lg font-bold text-black">
                   Available Support Options
                 </h4>
@@ -393,7 +390,7 @@ export default function Academic() {
               {data.process.steps.map((step, index) => (
                 <article
                   key={index}
-                  className="group relative flex gap-5 rounded-2xl sm:border border-0 bg-gray-50 p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 border-primary/30 hover:bg-white hover:shadow-lg sm:p-3 sm:flex-col sm:items-center sm:border-transparent sm:bg-white sm:p-4 lg:text-center sm:hover:border-gray-100 sm:hover:border-primary/30 sm:bg-gray-50 hover:border-primary/30 sm:hover:shadow-lg"
+                  className="group relative flex gap-5 rounded-2xl sm:border border-0 bg-gray-50 sm:p-5 p-2 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-primary/30 border-primary/30 hover:bg-white hover:shadow-lg sm:p-3 sm:flex-col sm:items-center sm:border-transparent sm:bg-white lg:text-center sm:hover:border-gray-100 sm:hover:border-primary/30 sm:bg-gray-50 hover:border-primary/30 sm:hover:shadow-lg"
                 >
                   {/* Step Number */}
                   <div className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center sm:rounded-full rounded-2xl border-4 border-white bg-primary text-xl font-extrabold text-white shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rounded-full">
