@@ -7,7 +7,7 @@ export default function Academic() {
   return (
     <main className="overflow-hidden bg-white text-[#41464c]">
       {/* Hero Content */}
-      <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:py-22 sm:pt-0 sm:pb-0 px-2 py-0 pt-23 pb-15">
+      <section className="relative overflow-hidden z-1 bg-gradient-to-br from-blue-50 via-white to-indigo-50 sm:px-4 sm:pt-16 sm:pb-15 px-2 pt-23 pb-15">
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           <div className="mx-auto max-w-4xl text-center">
             {/* <span className="inline-flex items-center rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm">
@@ -35,7 +35,7 @@ export default function Academic() {
       </section>
 
       {/* Who We Support */}
-      <section className="sm:px-6 sm:py-10 px-0 py-7">
+      <section className="sm:px-6 sm:py-5 px-0 py-7">
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           <div className="grid items-center sm:gap-10 gap-3 lg:grid-cols-2 lg:gap-16 sm:p-[1rem] p-0">
             {/* Heading and Description */}
@@ -64,20 +64,20 @@ export default function Academic() {
             </div>
 
             {/* Support Items */}
-            <div className="rounded-2xl border border-gray-100 bg-gray-50 p-2 sm:p-8">
+            <div className="rounded-2xl border border-gray-100 bg-gray-50 p-2 sm:p-4">
               <ul className="space-y-4">
                 {data.whoWeSupport.items.map((item, index) => (
                   <li
                     key={index}
-                    className="group flex items-start gap-4 rounded-xl border border-gray-100 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-primary hover:shadow-md sm:p-5"
+                    className="group flex items-start sm:items-center gap-4 rounded-xl border border-gray-100 bg-white p-3 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-primary hover:shadow-md sm:p-4"
                   >
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-sm font-bold text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-sm font-bold text-primary transition-colors group-hover:bg-primary group-hover:text-white">
                       {String(index + 1).padStart(2, "0")}
-                    </span>
+                    </div>
 
-                    <span className="pt-1 text-sm leading-6 text-gray-700 sm:text-base sm:leading-7">
+                    <p className="text-sm leading-5 text-gray-700 sm:text-base sm:leading-5.5">
                       {item}
-                    </span>
+                    </p>
                   </li>
                 ))}
               </ul>
@@ -93,15 +93,15 @@ export default function Academic() {
       </section>
 
       {/* Services */}
-      <section id="services" className="bg-gray-50 px-0 py-8 sm:px-6 sm:py-16">
+      <section id="services" className="bg-gray-50 px-0 py-8 sm:px-6 sm:py-8.5">
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
-          <div className="mx-auto mb-4 max-w-3xl text-center sm:mb-14">
+          <div className="mx-auto mb-4 max-w-3xl text-center sm:mb-8">
             <span className="inline-flex rounded-full border border-primary/10 bg-white px-4 py-2 text-sm font-semibold text-primary">
               Our Expertise
             </span>
 
-            <h2 className="sm:mt-5 mt-3 text-xl font-bold leading-tight sm:text-4xl lg:text-2xl">
+            <h2 className="sm:mt-3.5 mt-3 text-xl font-bold leading-tight sm:text-4xl lg:text-2xl">
               {data.services.heading}
             </h2>
           </div>
@@ -111,15 +111,15 @@ export default function Academic() {
             {data.services.items.map((service, index) => (
               <article
                 key={index}
-                className="group flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-primary/10 hover:shadow-xl sm:p-7"
+                className="group flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-primary/10 hover:shadow-xl sm:p-4"
               >
                 {/* Card Number */}
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-base font-bold text-primary transition duration-300 group-hover:bg-primary group-hover:text-white sm:h-14 sm:w-14 sm:text-lg">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-base font-bold text-primary transition duration-300 group-hover:bg-primary group-hover:text-white sm:h-14 sm:w-14 sm:text-lg">
                   {String(index + 1).padStart(2, "0")}
                 </div>
 
                 {/* Service Title */}
-                <h3 className="mt-5 text-xl font-bold leading-snug transition-colors group-hover:text-primary sm:text-2xl">
+                <h3 className="mt-5 text-lg font-bold leading-snug transition-colors group-hover:text-primary sm:text-xl">
                   {service.title}
                 </h3>
 
@@ -165,8 +165,8 @@ export default function Academic() {
                 )}
 
                 {/* Bottom Accent */}
-                <div className="mt-auto pt-6">
-                  <div className="h-1 w-12 rounded-full bg-primary transition-all duration-300 group-hover:w-full" />
+                <div className="mt-auto pt-6 hidden sm:block">
+                  <div className="h-1 w-25 rounded-full bg-primary transition-all duration-300 group-hover:w-full" />
                 </div>
               </article>
             ))}
@@ -177,7 +177,7 @@ export default function Academic() {
       {/* Research Quality, Ethics, Coverage & Budget */}
       <section
         id="research-standards"
-        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-0 py-8 sm:px-6 sm:py-20"
+        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-0 py-8 sm:px-6 sm:py-10"
       >
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
@@ -363,7 +363,7 @@ export default function Academic() {
       {/* How We Work - Process Section */}
       <section
         id="research-process"
-        className="relative overflow-hidden bg-white px-0 py-8 sm:px-8 sm:py-24"
+        className="relative overflow-hidden bg-white px-0 py-8 sm:px-8 sm:py-10"
       >
         <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
           {/* Section Header */}
@@ -425,7 +425,7 @@ export default function Academic() {
           </div>
 
           {/* Bottom Note */}
-          <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-primary/10 bg-blue-50/70 p-5 text-center sm:mt-16 sm:p-7">
+          <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-primary/10 bg-blue-50/70 p-3 text-center sm:mt-8 sm:p-4">
             <p className="text-sm leading-7 text-gray-700 sm:text-base">
               From the initial research brief to final deliverables, we keep the
               process structured, transparent and aligned with your agreed
@@ -436,7 +436,7 @@ export default function Academic() {
       </section>
 
       {/* FAQ Section */}
-      <section id="faq" className="bg-white px-4 py-7 sm:px-8 sm:py-24">
+      <section id="faq" className="bg-white px-4 py-7 sm:px-8 sm:py-4">
         <div className="mx-auto max-w-5xl">
           {/* Section Header */}
           <div className="mx-auto sm:mb-12 mb-5 max-w-3xl text-center sm:mb-14">
@@ -495,7 +495,7 @@ export default function Academic() {
           </div>
 
           {/* Bottom Text */}
-          <div className="sm:mt-10 mt-3 text-center">
+          <div className="sm:mt-5 mt-3 text-center">
             <p className="text-sm text-gray-600 sm:text-base">
               Still have questions about your research project?
             </p>
@@ -513,10 +513,10 @@ export default function Academic() {
       {/* Academic Research CTA Section */}
       <section
         id="academic-cta"
-        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-7 sm:px-6 sm:py-20"
+        className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-indigo-50 px-4 py-7 sm:px-6 sm:py-10"
       >
         <div className="container px-0 sm:px-4 mx-auto">
-          <div className="relative overflow-hidden rounded-3xl bg-[#41464c] px-4 py-5 shadow-xl sm:px-10 sm:py-14">
+          <div className="relative overflow-hidden rounded-3xl bg-[#41464c] px-4 py-5 shadow-xl sm:px-10 sm:py-10">
             {/* Decorative Shapes */}
             <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border-[35px] border-white/5" />
             <div className="pointer-events-none absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
