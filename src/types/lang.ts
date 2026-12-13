@@ -718,4 +718,23 @@ export interface AcademicResearchPageData {
     title: string;
     description: string;
   };
+
+  googleReviews: {
+    label: string;
+    heading: string;
+    description: string;
+    rating: string;
+    ratingText: string;
+    reviews: {
+      id: number;
+      name: string;
+      avatar: string;
+      meta: string;
+      date: string;
+      rating: number;
+      text: string;
+    }[];
+    readMoreText: string;
+    googleReviewsUrl: string;
+  };
 }
