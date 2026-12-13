@@ -1,0 +1,295 @@
+{
+  "hero": {
+    "title": "Academic Research Support",
+    "subtitle": "Your Research Questions. Our Fieldwork Expertise.",
+    "description": "Participant recruitment and data collection for universities, researchers and academic institutions.",
+    "primaryButton": {
+      "text": "Request a Research Quote",
+      "link": "/contact"
+    },
+    "secondaryButton": {
+      "text": "Discuss Your Study",
+      "link": "/contact"
+    }
+  },
+  "whoWeSupport": {
+    "heading": "Who We Support",
+    "subHeading": "We work with researchers at different stages of their academic journey:",
+    "description": "Creative Consulting Services Limited (CCSL) helps academic researchers turn research designs into practical, well-managed fieldwork. We support universities, PhD scholars, postgraduate students, research centres and independent researchers with participant recruitment, survey programming, quantitative data collection and qualitative research. Whether you are testing a questionnaire, conducting interviews for a dissertation or coordinating a study across several locations, our team can help you reach the right participants and collect data aligned with your research objectives. Based in Bangladesh, we also coordinate international projects through our regional teams and research partners.",
+    "items": [
+      "PhD and doctoral researchers conducting pilot studies, surveys, interviews and dissertation fieldwork.",
+      "Master's and postgraduate students seeking practical support within a defined budget and timeframe.",
+      "University faculty and research teams undertaking institutional, collaborative and funded research.",
+      "Research institutes and policy organisations exploring social, economic, behavioural and development questions.",
+      "International universities requiring local recruitment, language support and fieldwork coordination in Bangladesh.",
+      "Student research teams needing a clearly defined recruitment or data collection service."
+    ],
+    "bottomText": "We can support one stage of your project or coordinate the complete fieldwork process."
+  },
+  "services": {
+    "heading": "Our Academic Research Services",
+    "items": [
+      {
+        "title": "Research Planning and Fieldwork Feasibility",
+        "paragraphs": [
+          "A successful study starts with a realistic plan for reaching eligible participants.",
+          "We review your target population, proposed methodology, sample size, questionnaire length, recruitment criteria and geographic coverage. Based on these requirements, we advise on fieldwork feasibility, practical recruitment options, likely timelines and costs."
+        ],
+        "bottomText": "Our input helps you plan implementation while retaining control of your academic research design."
+      },
+      {
+        "title": "Participant Recruitment",
+        "paragraphs": [
+          "Finding suitable participants can be one of the most challenging parts of academic research.",
+          "CCSL recruits participants against agreed screening criteria, which may include age, location, occupation, education, household characteristics, product usage or professional experience."
+        ],
+        "subHeading": "Depending on feasibility, recruitment can include:",
+        "features": [
+          "General consumers and households.",
+          "Students, parents and young adults.",
+          "Employees, managers and business owners.",
+          "Professionals in software and IT-enabled services.",
+          "Retailers, merchants and small enterprises.",
+          "Rural and urban communities.",
+          "Migrant and returnee migrant workers.",
+          "Other specialist audiences defined by your research brief."
+        ],
+        "bottomText": "Recruitment may use our panel, targeted outreach, field teams or agreed partner sources. The approach and relevant limitations are discussed before launch."
+      },
+      {
+        "title": "Online Surveys and Participant Recruitment",
+        "paragraphs": [
+          "Already have your questionnaire programmed? We can recruit eligible participants to complete your own survey link, including a university-hosted Qualtrics questionnaire."
+        ],
+        "subHeading": "Our support can include:",
+        "features": [
+          "Screening and eligibility verification.",
+          "Survey invitation and recruitment management.",
+          "Pilot testing.",
+          "Quota monitoring.",
+          "Participant incentive administration, where agreed.",
+          "Completion tracking and quality review."
+        ],
+        "bottomText": "Where technically supported, we can coordinate unique participant identifiers and completion confirmation with your survey platform."
+      },
+      {
+        "title": "Survey Programming and Testing",
+        "paragraphs": [
+          "We can convert your approved questionnaire into a digital survey for online, telephone or face-to-face data collection."
+        ],
+        "subHeading": "Programming support includes:",
+        "features": [
+          "Screening questions and eligibility routing.",
+          "Skip logic and response validation.",
+          "Quotas and question randomisation, where required.",
+          "Mobile-friendly questionnaire layouts.",
+          "Bangla and English survey versions.",
+          "Testing before fieldwork begins."
+        ],
+        "bottomText": "Platform selection depends on your study requirements and access arrangements. We work with tools including Qualtrics, SurveyToGo, Kobo/ODK and SurveyCTO."
+      },
+      {
+        "title": "Quantitative Data Collection",
+        "paragraphs": [
+          "We organise quantitative fieldwork using an approach appropriate to your population, research design and budget."
+        ],
+        "subHeading": "Available methods include:",
+        "features": [
+          "Online surveys — CAWI: Suitable for digitally accessible audiences.",
+          "Face-to-face interviews — CAPI: Useful for household, community and audience groups requiring in-person access.",
+          "Telephone interviews — CATI: Suitable when an appropriate contact source is available.",
+          "Paper-based interviews — PAPI: Available where the approved design or field conditions require them."
+        ],
+        "bottomText": "We can implement agreed quotas, sampling procedures, interviewer instructions and fieldwork reporting."
+      },
+      {
+        "title": "Qualitative Research Support",
+        "paragraphs": [
+          "For studies exploring experiences, attitudes and decision-making, CCSL supports qualitative research."
+        ],
+        "subHeading": "Available research methods:",
+        "features": [
+          "In-depth interviews.",
+          "Key informant interviews.",
+          "Focus group discussions.",
+          "Mini-group discussions.",
+          "Community and observational research."
+        ],
+        "bottomText": "Services can include participant recruitment, scheduling, local moderation, venue arrangements, online session coordination, consent-based recording and transcription. Researchers may conduct the interviews themselves or request moderation support using an approved discussion guide."
+      },
+      {
+        "title": "Pilot Studies and Questionnaire Testing",
+        "paragraphs": [
+          "A pilot can identify practical issues before the main study begins."
+        ],
+        "subHeading": "We help assess:",
+        "features": [
+          "Questionnaire clarity and flow.",
+          "Interview duration.",
+          "Screening effectiveness.",
+          "Participant understanding.",
+          "Survey routing and technical performance.",
+          "Recruitment feasibility."
+        ],
+        "bottomText": "We share field observations so you can refine your instruments before the main data collection stage."
+      },
+      {
+        "title": "Translation, Transcription and Local Language Support",
+        "paragraphs": [
+          "We provide Bangla and English language support for research materials and interviews."
+        ],
+        "subHeading": "Depending on the agreed scope, services include:",
+        "features": [
+          "Questionnaire translation.",
+          "Consent form translation.",
+          "Discussion guide adaptation.",
+          "Transcription.",
+          "English translation of interview transcripts."
+        ],
+        "bottomText": "Back-translation and additional language review can be quoted where required by your research protocol."
+      },
+      {
+        "title": "Data Preparation and Delivery",
+        "paragraphs": [
+          "We prepare collected data for your next stage of research."
+        ],
+        "subHeading": "Agreed deliverables may include:",
+        "features": [
+          "Raw and cleaned survey datasets.",
+          "Variable labels and a codebook.",
+          "Open-ended response coding.",
+          "Recruitment and fieldwork summaries.",
+          "Anonymised interview transcripts.",
+          "A record of agreed quality exclusions."
+        ],
+        "bottomText": "Survey data can be supplied in agreed formats such as Excel, CSV or SPSS. Any statistical analysis, qualitative coding or reporting requirements should be specified separately so we can confirm the appropriate support and cost."
+      }
+    ]
+  },
+  "qualityControl": {
+    "heading": "Quality Control Built Around Your Study",
+    "description": "Data quality depends on clear procedures throughout recruitment and fieldwork.",
+    "features": [
+      "Participant screening and eligibility verification.",
+      "Interviewer briefing and training.",
+      "Questionnaire testing.",
+      "Quota and fieldwork progress monitoring.",
+      "Interview duration and response consistency checks.",
+      "Duplicate response review.",
+      "Supervisor checks and participant back-checks.",
+      "Recording or location checks where appropriate and consented."
+    ],
+    "bottomText": "Before launch, we agree on quality standards, exclusion criteria and any replacement arrangements. We also document recruitment methods and fieldwork limitations to support transparent academic reporting."
+  },
+  "ethicalResearch": {
+    "heading": "Ethical and Confidential Research Support",
+    "paragraphs": [
+      "We work within the requirements of your approved research protocol and institutional guidance.",
+      "Our fieldwork approach supports informed consent, voluntary participation and confidentiality. Recording, recontact and collection of identifying information are agreed in advance, with access limited to authorised project personnel.",
+      "For research involving children, sensitive topics or potentially vulnerable participants, additional safeguards must be established before recruitment begins.",
+      "Researchers remain responsible for obtaining the necessary university ethics approval and confirming institutional requirements. CCSL can provide operational information to support that process."
+    ]
+  },
+  "coverage": {
+    "heading": "Bangladesh Coverage and International Coordination",
+    "paragraphs": [
+      "CCSL supports academic fieldwork across Bangladesh, including urban and rural locations, subject to study feasibility and access.",
+      "Our local teams help researchers manage language, recruitment, travel and field coordination. For international studies, we assess each market separately and coordinate implementation through relevant teams and research partners.",
+      "Coverage, recruitment sources and local requirements are confirmed in the proposal."
+    ]
+  },
+  "process": {
+    "heading": "How We Work By Step",
+    "steps": [
+      {
+        "title": "Share Your Research Brief",
+        "description": "Tell us about your objectives, target participants, methodology, sample size, locations, deadline and expected deliverables."
+      },
+      {
+        "title": "Receive a Feasibility Review and Quotation",
+        "description": "We assess the scope and provide an itemised proposal with costs, assumptions, exclusions and a proposed timeline."
+      },
+      {
+        "title": "Finalise Materials and Pilot",
+        "description": "We agree on the questionnaire or discussion guide, recruitment criteria, consent process and quality procedures. A pilot is conducted where included."
+      },
+      {
+        "title": "Launch Fieldwork",
+        "description": "Our team manages the agreed recruitment and data collection activities, with progress updates throughout implementation."
+      },
+      {
+        "title": "Receive Your Deliverables",
+        "description": "We complete the agreed quality checks and deliver the data, transcripts and supporting documentation specified in your proposal."
+      }
+    ]
+  },
+  "budget": {
+    "heading": "Flexible Support for Academic Budgets",
+    "description": "Every academic study has different requirements. We offer quotations based on your actual scope, with options such as:",
+    "options": [
+      "Recruitment only.",
+      "Recruitment and incentive management.",
+      "Survey programming only.",
+      "Complete quantitative fieldwork.",
+      "Qualitative recruitment and interview support.",
+      "Pilot research before a larger study."
+    ],
+    "bottomText": "Costs depend on participant availability, screening criteria, sample size, interview length, methodology, locations and deliverables. Incentives, taxes and any additional charges are identified in the quotation. Where possible, we suggest practical scope options to help you work within your budget."
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Can participants use my own Qualtrics survey link?",
+        "answer": "Yes. We can recruit participants to your own Qualtrics link or another compatible survey platform. Screening, tracking and completion confirmation arrangements are agreed before recruitment."
+      },
+      {
+        "question": "Can you support a small dissertation or pilot study?",
+        "answer": "Yes. Share your proposed sample and requirements, and we will assess feasibility and provide a quotation for the relevant services."
+      },
+      {
+        "question": "Can I receive only the dataset?",
+        "answer": "Yes. You can request recruitment and data collection with an agreed dataset as the main deliverable."
+      },
+      {
+        "question": "Can you recruit professionals or business respondents?",
+        "answer": "Yes, subject to feasibility. We review the required roles, industries, seniority and eligibility criteria before confirming recruitment capacity."
+      },
+      {
+        "question": "Can you guarantee a nationally representative sample?",
+        "answer": "Representativeness depends on the sampling frame, selection method, coverage and response patterns. We can help implement an agreed sampling design and document its limitations. Quotas alone do not establish national representativeness."
+      },
+      {
+        "question": "How long does an academic study take?",
+        "answer": "Timing depends on audience availability, sample size, methodology, approvals and locations. We provide a project-specific schedule after reviewing your brief."
+      },
+      {
+        "question": "Will you write my thesis or dissertation?",
+        "answer": "Our services focus on research implementation, fieldwork and agreed technical support. Academic interpretation, authorship and submission remain the researcher's responsibility."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Let's Plan Your Academic Research",
+    "description": "Share your research brief with CCSL to discuss participant recruitment, data collection and fieldwork support.",
+    "requiredInformation": [
+      "University or institution.",
+      "Research topic and objectives.",
+      "Target participant profile.",
+      "Country and study locations.",
+      "Required sample size.",
+      "Survey or interview length.",
+      "Preferred methodology.",
+      "Expected deliverables.",
+      "Ethics approval status.",
+      "Deadline and available budget, if known."
+    ],
+    "buttonText": "Request a Research Quote",
+    "buttonLink": "/contact",
+    "email": "abu.sayeed@ccsbd.com"
+  },
+  "seo": {
+    "title": "Academic Research Support in Bangladesh | CCSL",
+    "description": "CCSL supports academic research in Bangladesh with participant recruitment, online surveys, interviews, fieldwork, transcription and data preparation."
+  }
+}

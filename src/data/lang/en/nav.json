@@ -23,7 +23,11 @@
       "link": "https://ccslbd.com/online-panel-bangladesh-global/"
     },
     { "title": "Blogs", "link": "/blogs" },
-    { "title": "FAQ", "link": "/faq" }
+    { "title": "FAQ", "link": "/faq" },
+    {
+      "title": "Academic Research",
+      "link": "/academic-research-support-bangladesh"
+    }
   ],
   "btnText": "Contact Us"
 }

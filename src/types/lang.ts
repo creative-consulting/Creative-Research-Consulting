@@ -628,3 +628,94 @@ export interface MethodologyCTAData {
   subtitle: string;
   ctaText: string;
 }
+
+// Academic Research Support Page
+
+export interface AcademicResearchPageData {
+  hero: {
+    title: string;
+    subtitle: string;
+    description: string;
+    primaryButton: {
+      text: string;
+      link: string;
+    };
+    secondaryButton: {
+      text: string;
+      link: string;
+    };
+  };
+
+  whoWeSupport: {
+    heading: string;
+    description: string;
+    subHeading: string;
+    items: string[];
+    bottomText: string;
+  };
+
+  services: {
+    heading: string;
+    items: {
+      title: string;
+      paragraphs: string[];
+      subHeading?: string;
+      features?: string[];
+      bottomText?: string;
+    }[];
+  };
+
+  qualityControl: {
+    heading: string;
+    description: string;
+    features: string[];
+    bottomText: string;
+  };
+
+  ethicalResearch: {
+    heading: string;
+    paragraphs: string[];
+  };
+
+  coverage: {
+    heading: string;
+    paragraphs: string[];
+  };
+
+  process: {
+    heading: string;
+    steps: {
+      title: string;
+      description: string;
+    }[];
+  };
+
+  budget: {
+    heading: string;
+    description: string;
+    options: string[];
+    bottomText: string;
+  };
+
+  faq: {
+    heading: string;
+    items: {
+      question: string;
+      answer: string;
+    }[];
+  };
+
+  cta: {
+    heading: string;
+    description: string;
+    requiredInformation: string[];
+    buttonText: string;
+    buttonLink: string;
+    email: string;
+  };
+
+  seo: {
+    title: string;
+    description: string;
+  };
+}
