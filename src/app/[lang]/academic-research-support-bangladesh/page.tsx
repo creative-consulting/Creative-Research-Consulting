@@ -1,5 +1,6 @@
 import academicData from "@/data/lang/en/screen/academic-research.json";
 import type { AcademicResearchPageData } from "@/types/lang";
+import GoogleReviews from "@/components/screens/academic/googlereview";
 
 const data: AcademicResearchPageData = academicData;
 
@@ -610,6 +611,9 @@ export default function Academic() {
           </div>
         </div>
       </section>
+
+      {/* Google Reviews Section */}
+      <GoogleReviews data={data.googleReviews} />
     </main>
   );
 }

@@ -291,5 +291,71 @@
   "seo": {
     "title": "Academic Research Support in Bangladesh | CCSL",
     "description": "CCSL supports academic research in Bangladesh with participant recruitment, online surveys, interviews, fieldwork, transcription and data preparation."
+  },
+
+  "googleReviews": {
+    "label": "Client Reviews",
+    "heading": "What Our Clients Say",
+    "description": "Discover what our clients say about their experience working with Creative Consulting Services Limited.",
+    "rating": "5.0",
+    "ratingText": "Google Reviews",
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Suzana Amberin",
+        "avatar": "/academic/suzana_pic.png",
+        "meta": "6 reviews · 3 photos",
+        "date": "a week ago",
+        "rating": 5,
+        "text": "I hired Creative Consulting Services Limited to collect survey responses for my master's thesis, and I'm really happy with their service. They distributed my own Google Form to my target group based in Bangladesh and delivered more than 300 responses within the agreed time, even going beyond the number I asked for. I’m very impressed and so glad to find them! Communication with Mr. Abu Sayeed was quick and clear throughout, and the price was fair for the quality and speed. I would highly recommend them to any student or researcher who needs reliable data collection in Bangladesh. Thank you so much for your help!"
+      },
+      {
+        "id": 2,
+        "name": "BLACK EDGE GAMING",
+        "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWW1ZGl-B0uLa7wRwgDmhBGyVHG7AkrHe_ImwGogN0hmjMDxxc=w48-h48-p-rp-mo-br100",
+        "meta": "1 review",
+        "date": "5 months ago",
+        "rating": 5,
+        "text": "Creative Consulting Services Limited is one of the most trusted research agencies in Dhaka. Their expertise in CAPI/CATI data collection and focus group discussions is outstanding. The project management team is incredibly supportive, responsive, and detail-oriented. Great experience overall!"
+      },
+      {
+        "id": 3,
+        "name": "Md Jahidul Islam",
+        "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjUMqvKD61VgAqJn3k918N-AN161DFYW-p7Fwz5zeRWgxU6-ulaY=w48-h48-p-rp-mo-br100",
+        "meta": "1 review",
+        "date": "5 months ago",
+        "rating": 5,
+        "text": "The team arrived right on time and did a flawless job. They were highly professional, cleaned up everything before leaving, and charged exactly what was quoted. Highly recommend their services!"
+      },
+      {
+        "id": 4,
+        "name": "Miraz M10",
+        "avatar": "https://lh3.googleusercontent.com/a/ACg8ocKXWd7rKjw6JPkz1IvyH_TWs_YzgmtdPOnH0VHjkxZ7RhtShA=w48-h48-p-rp-mo-br100",
+        "meta": "1 review",
+        "date": "5 months ago",
+        "rating": 5,
+        "text": "Excellent service and a great experience overall. The team was professional, reliable, and exceeded my expectations. Highly recommended!"
+      },
+      {
+        "id": 5,
+        "name": "ResearchAid",
+        "avatar": "https://lh3.googleusercontent.com/a/ACg8ocJWg7l2NRHxmVUfiG0DPhVzkrTVWjYC-WfF4mLhh3k5SbEHlA=w48-h48-p-rp-mo-br100",
+        "meta": "2 reviews · 5 photos",
+        "date": "4 months ago",
+        "rating": 5,
+        "text": "My experience with them has been very nice, they are very professional with their work."
+      },
+      {
+        "id": 6,
+        "name": "Shaikh Mostofa",
+        "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWq_gPsny-GC9Qvrxj-j6qdQB9b2lUewqwavOcRzgH0a4XbRt7z=w48-h48-p-rp-mo-ba12-br100",
+        "meta": "Local Guide · 112 reviews",
+        "date": "11 months ago",
+        "rating": 5,
+        "text": "Creative Consulting Services Limited (Market Research Company/Agency in Bangladesh) has a professional and skilled team and they work well."
+      }
+    ],
+    "readMoreText": "Read All Reviews",
+    "googleReviewsUrl": "https://www.google.com/maps/place/Creative+Consulting+Services+Limited+(Market+Research+Company%2FAgency+in+Bangladesh)/@23.8015411,90.351716,2934m/data=!3m1!1e3!4m12!1m2!2m1!1sCreative+Consulting+Services,+1286+Begum+Rokeya+Avenue,+Dhaka!3m8!1s0x3755c0d0e3c94fff:0xda9f94cbe08ab99f!8m2!3d23.8015411!4d90.3707704!9m1!1b1!15sCj1DcmVhdGl2ZSBDb25zdWx0aW5nIFNlcnZpY2VzLCAxMjg2IEJlZ3VtIFJva2V5YSBBdmVudWUsIERoYWthWj0iO2NyZWF0aXZlIGNvbnN1bHRpbmcgc2VydmljZXMgMTI4NiBiZWd1bSByb2tleWEgYXZlbnVlIGRoYWthkgERbWFya2V0X3Jlc2VhcmNoZXKaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnBDVkdNemFGcFdNRTV5V2xod2VXRlhUWGRsVkZsNFlWaHJORTF1WXhBQuABAPoBBAg4EEI!16s%2Fg%2F11fjtp21hy?hl=en-US&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
   }
 }
